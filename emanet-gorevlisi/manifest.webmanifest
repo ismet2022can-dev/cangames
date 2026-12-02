@@ -1,0 +1,41 @@
+{
+ "name": "Emanet Görevlisi",
+ "short_name": "Emanet",
+ "description": "Otogarda ve havalimanında kaybolan eşyaları sahiplerine kavuştur.",
+ "lang": "tr",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#1c3a5a",
+ "theme_color": "#1c3a5a",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "ikon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "ikon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "ikon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
